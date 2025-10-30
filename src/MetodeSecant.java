@@ -57,6 +57,7 @@ public class MetodeSecant {
         int iterasi = 0;
 
         System.out.println("Iterasi\t\tx0\t\tx1\t\tx2\t\tf(x2)");
+        System.out.println("bbk");
 
         do {
             double fx0 = f(x0);
